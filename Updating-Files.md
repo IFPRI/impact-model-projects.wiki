@@ -1,6 +1,6 @@
 ### Notes
 
-All files can be easily edited by using [Prose](http://prose.io/#IFPRI/impact-model-projects)
+All files can be easily edited by using [Prose](http://prose.io/#IFPRI/impact-model-projects) (which requires permission to access your GitHub account)
 
 All text will later be parsed as [Markdown](http://daringfireball.net/projects/markdown/syntax) before rendering on the site.
 
