@@ -38,9 +38,9 @@ Changes can take up to 15 minutes to appear on the site.
 
 3. Specify tags, scenarios, and an image in the file metadata:
 
-![project-metadata](http://cl.ly/image/2D1S3C0D2E2M/Screen%20Shot%202015-02-05%20at%202.21.21%20PM.png)
+    ![project-metadata](http://cl.ly/image/2D1S3C0D2E2M/Screen%20Shot%202015-02-05%20at%202.21.21%20PM.png)
 
-Make sure to save & commit with a message describing your changes.
+    Make sure to save & commit with a message describing your changes.
 
 4. Edit `projects.md` in the same folder and add the name of your project on a new line
 
