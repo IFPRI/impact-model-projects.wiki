@@ -58,3 +58,10 @@ Again, remember to save & commit your changes.
 ![scenario-metadata](http://cl.ly/image/0B1p3T1U2c1u/Screen%20Shot%202015-02-05%20at%202.27.21%20PM.png)
 
 Make sure to save & commit with a message describing your changes.
+
+### Deleting Files
+
+If you need to delete files, the click "Settings" from the right pane of any file and select "Delete this file"
+
+<img width="280" alt="editing__nojekyll__nojekyll_at_gh-pages_ _prose" src="https://cloud.githubusercontent.com/assets/7108211/10941749/d4a8b6d2-82da-11e5-9fb1-07e7a4405b42.png">
+
