@@ -4,6 +4,8 @@ All files can be easily edited by using [Prose](http://prose.io/#IFPRI/impact-mo
 
 All text will later be parsed as [Markdown](http://daringfireball.net/projects/markdown/syntax) before rendering on the site.
 
+All project, scenario, and variables names should be given in lowercase with no spaces.
+
 File metadata can be accessed via this button on the right side of all files:
 
 ![metadata-button](http://cl.ly/image/1l3p261Q1r0O/Screen%20Shot%202015-02-05%20at%202.19.55%20PM.png)
