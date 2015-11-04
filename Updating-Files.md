@@ -42,6 +42,10 @@ Changes can take up to 15 minutes to appear on the site.
 
 Make sure to save & commit with a message describing your changes.
 
+4. Edit `projects.md` in the same folder and add the name of your project on a new line
+
+Again, remember to save & commit your changes.
+
 ### To create a new scenario
 
 1. Upload new data
